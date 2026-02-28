@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Fútbol Pro | Portal Deportivo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">⚽ FútbolPro</div>
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#equipos">Equipos</a>
+        <a href="#tabla">Tabla</a>
+        <a href="#contacto">Contacto</a>
+        <button id="modoOscuroBtn">🌙</button>
+    </nav>
+</header>
+
+<section id="inicio" class="hero">
+    <h1>La Pasión del Fútbol Mundial</h1>
+    <p>Noticias, equipos y estadísticas actualizadas</p>
+</section>
+
+<section id="equipos">
+    <h2>Equipos Destacados</h2>
+    <div class="contenedor-equipos">
+
+        <div class="card">
+            <h3>Real Madrid</h3>
+            <p>El club más laureado de Europa.</p>
+        </div>
+
+        <div class="card">
+            <h3>FC Barcelona</h3>
+            <p>Filosofía ofensiva y cantera histórica.</p>
+        </div>
+
+        <div class="card">
+            <h3>Manchester City</h3>
+            <p>Dominio reciente en Inglaterra.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="tabla">
+    <h2>Tabla de Posiciones</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Equipo</th>
+                <th>Puntos</th>
+                <th>Partidos</th>
+            </tr>
+        </thead>
+        <tbody id="tablaBody">
+        </tbody>
+    </table>
+</section>
+
+<section id="contacto">
+    <h2>Contacto</h2>
+    <form id="formulario">
+        <input type="text" placeholder="Nombre" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Mensaje"></textarea>
+        <button type="submit">Enviar</button>
+    </form>
+    <p id="mensajeEnviado"></p>
+</section>
+
+<footer>
+    <p>© 2026 FútbolPro | Diseño Profesional</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
